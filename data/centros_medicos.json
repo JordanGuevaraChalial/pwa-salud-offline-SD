@@ -9,11 +9,30 @@
     "distritoSalud": "23D01",
     "parroquia": "Santo Domingo de los Colorados",
     "direccion": "Via a la Comunidad Colorados el Bua",
-    "ubicacion": { "latitud": -0.23389, "longitud": -79.17247 },
+    "ubicacion": {
+      "latitud": -0.23389,
+      "longitud": -79.17247
+    },
     "telefono": "02-2750430",
     "horarioAtencion": "Emergencia: 24 horas; Consulta externa: Lunes a Viernes 08:00-17:00",
-    "especialidades": ["Medicina General", "Pediatria", "Ginecologia y Obstetricia", "Cirugia General", "Medicina Interna", "Traumatologia", "Neonatologia"],
-    "servicios": ["Emergencia 24h", "Hospitalizacion", "Laboratorio Clinico", "Rayos X", "Farmacia", "Vacunacion", "Partos"],
+    "especialidades": [
+      "Medicina General",
+      "Pediatria",
+      "Ginecologia y Obstetricia",
+      "Cirugia General",
+      "Medicina Interna",
+      "Traumatologia",
+      "Neonatologia"
+    ],
+    "servicios": [
+      "Emergencia 24h",
+      "Hospitalizacion",
+      "Laboratorio Clinico",
+      "Rayos X",
+      "Farmacia",
+      "Vacunacion",
+      "Partos"
+    ],
     "fuenteDato": "MSP 2025 + OpenStreetMap",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Hospital general de referencia para la provincia de Santo Domingo de los Tsachilas"
@@ -28,11 +47,28 @@
     "distritoSalud": "IESS",
     "parroquia": "Santo Domingo de los Colorados",
     "direccion": "Av. Principal, Santo Domingo",
-    "ubicacion": { "latitud": -0.25120, "longitud": -79.16530 },
+    "ubicacion": {
+      "latitud": -0.2512,
+      "longitud": -79.1653
+    },
     "telefono": "1500",
     "horarioAtencion": "Emergencia: 24 horas; Consulta externa: Lunes a Viernes 08:00-16:00",
-    "especialidades": ["Medicina General", "Pediatria", "Ginecologia", "Cirugia General", "Cardiologia", "Traumatologia"],
-    "servicios": ["Emergencia 24h", "Hospitalizacion", "Laboratorio Clinico", "Rayos X", "Farmacia", "Tomografia"],
+    "especialidades": [
+      "Medicina General",
+      "Pediatria",
+      "Ginecologia",
+      "Cirugia General",
+      "Cardiologia",
+      "Traumatologia"
+    ],
+    "servicios": [
+      "Emergencia 24h",
+      "Hospitalizacion",
+      "Laboratorio Clinico",
+      "Rayos X",
+      "Farmacia",
+      "Tomografia"
+    ],
     "fuenteDato": "IESS + OpenStreetMap",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Atencion exclusiva para afiliados al IESS"
@@ -47,11 +83,24 @@
     "distritoSalud": "IESS",
     "parroquia": "Santo Domingo de los Colorados",
     "direccion": "Centro de la ciudad, Santo Domingo",
-    "ubicacion": { "latitud": -0.25450, "longitud": -79.17000 },
+    "ubicacion": {
+      "latitud": -0.2545,
+      "longitud": -79.17
+    },
     "telefono": "1500",
     "horarioAtencion": "Lunes a Viernes: 08:00-16:00",
-    "especialidades": ["Medicina General", "Odontologia", "Psicologia", "Nutricion"],
-    "servicios": ["Consulta externa", "Laboratorio basico", "Farmacia", "Vacunacion"],
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Psicologia",
+      "Nutricion"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Laboratorio basico",
+      "Farmacia",
+      "Vacunacion"
+    ],
     "fuenteDato": "IESS",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Atencion ambulatoria para afiliados al IESS"
@@ -66,14 +115,26 @@
     "distritoSalud": "23D01",
     "parroquia": "Abraham Calazacon",
     "direccion": "Parroquia Abraham Calazacon, Santo Domingo",
-    "ubicacion": { "latitud": -0.22000, "longitud": -79.15000 },
+    "ubicacion": {
+      "latitud": -0.22,
+      "longitud": -79.15
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Viernes: 08:00-17:00; Sabados: 08:00-12:00",
-    "especialidades": ["Medicina General", "Enfermeria", "Odontologia"],
-    "servicios": ["Consulta externa", "Vacunacion", "Control prenatal", "Planificacion familiar"],
+    "especialidades": [
+      "Medicina General",
+      "Enfermeria",
+      "Odontologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Vacunacion",
+      "Control prenatal",
+      "Planificacion familiar"
+    ],
     "fuenteDato": "MSP 2025",
     "fechaActualizacion": "2026-10-01",
-    "observaciones": ""
+    "observaciones": "Centro de salud de primer nivel del MSP en la parroquia Abraham Calazacon."
   },
   {
     "id": "005",
@@ -85,11 +146,22 @@
     "distritoSalud": "23D01",
     "parroquia": "Alluriquin",
     "direccion": "Parroquia Alluriquin, Santo Domingo",
-    "ubicacion": { "latitud": -0.31000, "longitud": -79.05000 },
+    "ubicacion": {
+      "latitud": -0.31,
+      "longitud": -79.05
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
-    "especialidades": ["Medicina General", "Enfermeria", "Odontologia"],
-    "servicios": ["Consulta externa", "Vacunacion", "Control prenatal"],
+    "especialidades": [
+      "Medicina General",
+      "Enfermeria",
+      "Odontologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Vacunacion",
+      "Control prenatal"
+    ],
     "fuenteDato": "MSP 2025",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Zona rural, acceso limitado"
@@ -104,14 +176,24 @@
     "distritoSalud": "23D02",
     "parroquia": "San Jacinto del Bua",
     "direccion": "Parroquia San Jacinto del Bua, Santo Domingo",
-    "ubicacion": { "latitud": -0.28000, "longitud": -79.22000 },
+    "ubicacion": {
+      "latitud": -0.28,
+      "longitud": -79.22
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
-    "especialidades": ["Medicina General", "Enfermeria"],
-    "servicios": ["Consulta externa", "Vacunacion", "Control prenatal"],
+    "especialidades": [
+      "Medicina General",
+      "Enfermeria"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Vacunacion",
+      "Control prenatal"
+    ],
     "fuenteDato": "MSP 2025",
     "fechaActualizacion": "2026-10-01",
-    "observaciones": ""
+    "observaciones": "Centro de salud de primer nivel del MSP en la parroquia San Jacinto del Bua."
   },
   {
     "id": "007",
@@ -123,14 +205,25 @@
     "distritoSalud": "23D02",
     "parroquia": "Santo Domingo de los Colorados",
     "direccion": "Barrio La Modelo, Santo Domingo",
-    "ubicacion": { "latitud": -0.26000, "longitud": -79.18000 },
+    "ubicacion": {
+      "latitud": -0.26,
+      "longitud": -79.18
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
-    "especialidades": ["Medicina General", "Enfermeria", "Odontologia"],
-    "servicios": ["Consulta externa", "Vacunacion", "Laboratorio basico"],
+    "especialidades": [
+      "Medicina General",
+      "Enfermeria",
+      "Odontologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
     "fuenteDato": "MSP 2025",
     "fechaActualizacion": "2026-10-01",
-    "observaciones": ""
+    "observaciones": "Centro de salud de primer nivel del MSP en la zona urbana del canton."
   },
   {
     "id": "008",
@@ -142,11 +235,28 @@
     "distritoSalud": "Privado",
     "parroquia": "Santo Domingo de los Colorados",
     "direccion": "Av. Principal, Santo Domingo",
-    "ubicacion": { "latitud": -0.25500, "longitud": -79.16800 },
+    "ubicacion": {
+      "latitud": -0.255,
+      "longitud": -79.168
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Sabado: 08:00-20:00; Emergencia: 24h",
-    "especialidades": ["Medicina General", "Pediatria", "Ginecologia", "Cirugia General", "Cardiologia", "Dermatologia"],
-    "servicios": ["Emergencia 24h", "Hospitalizacion", "Laboratorio", "Rayos X", "Ecografia", "Farmacia"],
+    "especialidades": [
+      "Medicina General",
+      "Pediatria",
+      "Ginecologia",
+      "Cirugia General",
+      "Cardiologia",
+      "Dermatologia"
+    ],
+    "servicios": [
+      "Emergencia 24h",
+      "Hospitalizacion",
+      "Laboratorio",
+      "Rayos X",
+      "Ecografia",
+      "Farmacia"
+    ],
     "fuenteDato": "OpenStreetMap + directorio medico",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Servicio privado de pago"
@@ -161,11 +271,23 @@
     "distritoSalud": "Privado",
     "parroquia": "Santo Domingo de los Colorados",
     "direccion": "Centro urbano, Santo Domingo",
-    "ubicacion": { "latitud": -0.25300, "longitud": -79.17100 },
+    "ubicacion": {
+      "latitud": -0.253,
+      "longitud": -79.171
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Viernes: 08:00-18:00; Sabados: 08:00-13:00",
-    "especialidades": ["Medicina General", "Pediatria", "Odontologia", "Psicologia"],
-    "servicios": ["Consulta externa", "Laboratorio basico", "Farmacia"],
+    "especialidades": [
+      "Medicina General",
+      "Pediatria",
+      "Odontologia",
+      "Psicologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Laboratorio basico",
+      "Farmacia"
+    ],
     "fuenteDato": "Directorio medico local",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Servicio privado de pago"
@@ -180,13 +302,473 @@
     "distritoSalud": "23D01",
     "parroquia": "Luz de America",
     "direccion": "Parroquia Luz de America, Santo Domingo",
-    "ubicacion": { "latitud": -0.18000, "longitud": -79.10000 },
+    "ubicacion": {
+      "latitud": -0.18,
+      "longitud": -79.1
+    },
     "telefono": "Por verificar",
     "horarioAtencion": "Lunes a Viernes: 08:00-16:00",
-    "especialidades": ["Medicina General", "Enfermeria"],
-    "servicios": ["Consulta externa", "Vacunacion", "Primeros auxilios"],
+    "especialidades": [
+      "Medicina General",
+      "Enfermeria"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Vacunacion",
+      "Primeros auxilios"
+    ],
     "fuenteDato": "MSP 2025",
     "fechaActualizacion": "2026-10-01",
     "observaciones": "Zona rural periferica, cobertura de internet limitada"
+  },
+  {
+    "id": "011",
+    "nombreOficial": "Centro de Salud Augusto Egas",
+    "nombreCorto": "Augusto Egas",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel (tipo C)",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Santo Domingo de los Colorados",
+    "direccion": "Av. Quito 2502 y Ambato esquina",
+    "ubicacion": {
+      "latitud": -0.2551,
+      "longitud": -79.1718
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia",
+      "Medicina Familiar",
+      "Psicologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico",
+      "Planificacion familiar",
+      "Control del nino sano"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "012",
+    "nombreOficial": "Area de Salud No. 22 Los Rosales",
+    "nombreCorto": "Area No. 22 Los Rosales",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel (tipo C)",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Bomboli",
+    "direccion": "Sector Los Rosales, parroquia Bomboli",
+    "ubicacion": {
+      "latitud": -0.2421,
+      "longitud": -79.1768
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia",
+      "Medicina Familiar",
+      "Psicologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico",
+      "Planificacion familiar",
+      "Control del nino sano"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "013",
+    "nombreOficial": "Centro de Salud Santa Martha",
+    "nombreCorto": "Santa Martha",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Rio Verde",
+    "direccion": "Coop. Santa Martha, Av. Juan Montalvo, Sector 5",
+    "ubicacion": {
+      "latitud": -0.2473,
+      "longitud": -79.1682
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia",
+      "Medicina Familiar",
+      "Psicologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico",
+      "Planificacion familiar",
+      "Control del nino sano"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "014",
+    "nombreOficial": "Centro de Salud Ruminaui",
+    "nombreCorto": "Ruminaui",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Rio Verde",
+    "direccion": "Parroquia Rio Verde (zona urbana norte)",
+    "ubicacion": {
+      "latitud": -0.2364,
+      "longitud": -79.1703
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia",
+      "Medicina Familiar",
+      "Psicologia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico",
+      "Planificacion familiar",
+      "Control del nino sano"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "015",
+    "nombreOficial": "Centro de Salud Ciudad Nueva",
+    "nombreCorto": "Ciudad Nueva",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Bomboli",
+    "direccion": "Sector Ciudad Nueva, parroquia Bomboli",
+    "ubicacion": {
+      "latitud": -0.2489,
+      "longitud": -79.1815
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "016",
+    "nombreOficial": "Centro de Salud Paquisha",
+    "nombreCorto": "Paquisha",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Rio Verde",
+    "direccion": "Parroquia Rio Verde (sector Paquisha)",
+    "ubicacion": {
+      "latitud": -0.2402,
+      "longitud": -79.1748
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "017",
+    "nombreOficial": "Centro de Salud Montoneros de Alfaro",
+    "nombreCorto": "Montoneros de Alfaro",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Abraham Calazacon",
+    "direccion": "Parroquia Abraham Calazacon (sector Montoneros de Alfaro)",
+    "ubicacion": {
+      "latitud": -0.2301,
+      "longitud": -79.1689
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "018",
+    "nombreOficial": "Centro de Salud Cristo Vive",
+    "nombreCorto": "Cristo Vive",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Rio Verde",
+    "direccion": "Sector Cristo Vive, parroquia Rio Verde",
+    "ubicacion": {
+      "latitud": -0.2447,
+      "longitud": -79.1601
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "019",
+    "nombreOficial": "Centro de Salud Puerto Limon",
+    "nombreCorto": "Puerto Limon",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Puerto Limon",
+    "direccion": "Parroquia Puerto Limon",
+    "ubicacion": {
+      "latitud": -0.1937,
+      "longitud": -79.2297
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "020",
+    "nombreOficial": "Centro de Salud El Esfuerzo",
+    "nombreCorto": "El Esfuerzo",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "El Esfuerzo",
+    "direccion": "Parroquia El Esfuerzo",
+    "ubicacion": {
+      "latitud": -0.2723,
+      "longitud": -79.1946
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "021",
+    "nombreOficial": "Centro de Salud Valle Hermoso",
+    "nombreCorto": "Valle Hermoso",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Valle Hermoso",
+    "direccion": "Parroquia Valle Hermoso",
+    "ubicacion": {
+      "latitud": -0.2849,
+      "longitud": -79.1458
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "022",
+    "nombreOficial": "Centro de Salud Santa Maria del Toachi",
+    "nombreCorto": "Santa Maria del Toachi",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Santa Maria del Toachi",
+    "direccion": "Parroquia Santa Maria del Toachi",
+    "ubicacion": {
+      "latitud": -0.2708,
+      "longitud": -79.2281
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "023",
+    "nombreOficial": "Centro de Salud Nuevo Israel",
+    "nombreCorto": "Nuevo Israel",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Santo Domingo de los Colorados",
+    "direccion": "Sector Nuevo Israel, zona noroeste del canton",
+    "ubicacion": {
+      "latitud": -0.2206,
+      "longitud": -79.1793
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
+  },
+  {
+    "id": "024",
+    "nombreOficial": "Centro de Salud San Gabriel del Baba",
+    "nombreCorto": "San Gabriel del Baba",
+    "tipoCentro": "Centro de Salud",
+    "nivelAtencion": "Primer nivel",
+    "institucion": "MSP",
+    "distritoSalud": "23D01",
+    "parroquia": "Santo Domingo de los Colorados",
+    "direccion": "Sector San Gabriel del Baba, zona norte del canton",
+    "ubicacion": {
+      "latitud": -0.2107,
+      "longitud": -79.1922
+    },
+    "telefono": "No disponible (citas: MSP Salud en Linea)",
+    "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+    "especialidades": [
+      "Medicina General",
+      "Odontologia",
+      "Obstetricia"
+    ],
+    "servicios": [
+      "Consulta externa",
+      "Farmacia",
+      "Vacunacion",
+      "Laboratorio basico"
+    ],
+    "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
+    "fechaActualizacion": "2026-12-11",
+    "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
   }
 ]

@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    ESTILOS GENERALES - Salud Offline Santo Domingo
    Paleta de colores (cumplen contraste WCAG AA ≥ 4.5:1):
    - Azul principal: #1E88E5 (contraste 5.2:1 sobre blanco)
@@ -904,3 +904,87 @@ input:focus, select:focus {
 .mt-2 { margin-top: calc(var(--espaciado) * 2); }
 .mb-1 { margin-bottom: var(--espaciado); }
 .mb-2 { margin-bottom: calc(var(--espaciado) * 2); }
+
+/* ============================================================
+   ANIMACIONES Y MICRO-INTERACCIONES
+   Agregadas para mejorar la experiencia de usuario (UI/UX)
+   ============================================================ */
+
+/* Entrada suave de cada pantalla al cambiar de seccion */
+@keyframes pantalla-entrada {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.pantalla.activa {
+  animation: pantalla-entrada 0.35s ease-out;
+}
+
+/* Entrada escalonada de las tarjetas del menu principal */
+@keyframes tarjeta-entrada {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.pantalla.activa .tarjeta-menu {
+  animation: tarjeta-entrada 0.4s ease-out backwards;
+}
+
+.pantalla.activa .tarjeta-menu:nth-child(1) { animation-delay: 0.05s; }
+.pantalla.activa .tarjeta-menu:nth-child(2) { animation-delay: 0.15s; }
+.pantalla.activa .tarjeta-menu:nth-child(3) { animation-delay: 0.25s; }
+
+/* Aviso legal de la pantalla de inicio: aparece despues de las tarjetas */
+.pantalla.activa .aviso-legal-destacado {
+  animation: tarjeta-entrada 0.4s ease-out 0.35s backwards;
+}
+
+/* Retroalimentacion al presionar botones y tarjetas */
+.btn-principal:active,
+.btn-secundario:active,
+.btn-atras:active,
+.tarjeta-menu:active,
+.nav-item:active {
+  transform: scale(0.97);
+}
+
+/* Aparicion del toast de notificaciones (mantiene su centrado) */
+@keyframes toast-entrada {
+  from { opacity: 0; transform: translateX(-50%) translateY(16px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.toast:not([hidden]) {
+  animation: toast-entrada 0.3s ease-out;
+}
+
+/* Aparicion de la ficha de centro medico y de resultados */
+@keyframes contenido-entrada {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.ficha-contenido,
+.resultado-asistencia,
+.tarjeta-consejo {
+  animation: contenido-entrada 0.3s ease-out;
+}
+
+/* Respeto a la preferencia del usuario de reducir el movimiento
+   (accesibilidad - WCAG 2.1, criterio 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  .pantalla.activa,
+  .pantalla.activa .tarjeta-menu,
+  .pantalla.activa .aviso-legal-destacado,
+  .toast:not([hidden]),
+  .ficha-contenido,
+  .resultado-asistencia,
+  .tarjeta-consejo {
+    animation: none;
+  }
+
+  .tarjeta-menu:hover,
+  .tarjeta-menu:active {
+    transform: none;
+  }
+}
