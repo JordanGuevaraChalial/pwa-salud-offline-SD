@@ -7,9 +7,9 @@
    ============================================================ */
 
 // Nombres de las caches (versionar para forzar actualizacion)
-const CACHE_ESTATICO = 'salud-offline-estatico-v4';
-const CACHE_MAPAS = 'salud-offline-mapas-v4';
-const CACHE_DINAMICO = 'salud-offline-dinamico-v4';
+const CACHE_ESTATICO = 'salud-offline-estatico-v5';
+const CACHE_MAPAS = 'salud-offline-mapas-v5';
+const CACHE_DINAMICO = 'salud-offline-dinamico-v5';
 
 // Archivos esenciales para precache (se descargan en la instalacion)
 const ARCHIVOS_PRECACHE = [

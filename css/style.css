@@ -1,4 +1,4 @@
-﻿/* ============================================================
+/* ============================================================
    ESTILOS GENERALES - Salud Offline Santo Domingo
    Paleta de colores (cumplen contraste WCAG AA ≥ 4.5:1):
    - Azul principal: #1E88E5 (contraste 5.2:1 sobre blanco)
@@ -986,5 +986,56 @@ input:focus, select:focus {
   .tarjeta-menu:hover,
   .tarjeta-menu:active {
     transform: none;
+  }
+}
+
+/* ===== ICONOS SVG DE LA INTERFAZ (iconografia unificada) ===== */
+.icono-svg {
+  display: block;
+  width: 1.2em;
+  height: 1.2em;
+  flex-shrink: 0;
+}
+
+.app-icon .icono-svg,
+.app-icon-grande .icono-svg {
+  width: 34px;
+  height: 34px;
+  color: #ffffff;
+}
+
+.app-icon-grande .icono-svg {
+  width: 64px;
+  height: 64px;
+  color: var(--color-primario);
+}
+
+.tarjeta-icono .icono-svg {
+  width: 40px;
+  height: 40px;
+  color: var(--color-primario);
+}
+
+.tarjeta-consejos .tarjeta-icono .icono-svg {
+  color: var(--color-secundario);
+}
+
+.nav-icono .icono-svg {
+  width: 22px;
+  height: 22px;
+}
+
+.nav-item.activo .icono-svg {
+  color: var(--color-primario);
+}
+
+.btn-icono .icono-svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icono-svg {
+    transition: none;
   }
 }
