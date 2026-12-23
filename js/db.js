@@ -3,7 +3,7 @@
    Almacenes: centrosMedicos, nodosSintomas, consejosNaturales, configuracion
    ============================================================ */
 
-const DB = (function() {
+const DB = (function () {
   const NOMBRE_DB = 'SaludOfflineDB';
   const VERSION_DB = 1;
   let dbInstance = null;
@@ -18,7 +18,7 @@ const DB = (function() {
 
       const solicitud = indexedDB.open(NOMBRE_DB, VERSION_DB);
 
-      solicitud.onupgradeneeded = function(event) {
+      solicitud.onupgradeneeded = function (event) {
         const db = event.target.result;
         console.log('[DB] Actualizando estructura de base de datos...');
 
@@ -54,13 +54,13 @@ const DB = (function() {
         }
       };
 
-      solicitud.onsuccess = function(event) {
+      solicitud.onsuccess = function (event) {
         dbInstance = event.target.result;
         console.log('[DB] Base de datos abierta exitosamente');
         resolve(dbInstance);
       };
 
-      solicitud.onerror = function(event) {
+      solicitud.onerror = function (event) {
         console.error('[DB] Error al abrir base de datos:', event.target.error);
         reject('Error al abrir la base de datos: ' + event.target.error);
       };
@@ -72,78 +72,92 @@ const DB = (function() {
     try {
       const db = await abrirDB();
 
-      // Verificar si ya hay datos cargados
-      const count = await new Promise((resolve) => {
-        const tx = db.transaction('centrosMedicos', 'readonly');
-        const store = tx.objectStore('centrosMedicos');
-        const req = store.count();
-        req.onsuccess = () => resolve(req.result);
-        req.onerror = () => resolve(0);
-      });
+      // ✅ AHORA PRIMERO LEEMOS LA VERSIÓN GUARDADA
+      const txConfigLectura = db.transaction('configuracion', 'readonly');
+      const storeConfigLectura = txConfigLectura.objectStore('configuracion');
+      const reqVersion = storeConfigLectura.get('versionDatos');
 
-      if (count > 0) {
-        console.log('[DB] Datos ya cargados. Saltando inicializacion.');
+      reqVersion.onsuccess = async function () {
+        const versionGuardada = reqVersion.result;
+        const VERSION_ACTUAL = "1.0.1"; // ← CAMBIAS ESTE VALOR cuando actualices tu JSON
+
+        // Comprobar si ya existe la versión y si está al día
+        if (versionGuardada && versionGuardada.valor === VERSION_ACTUAL) {
+          console.log('[DB] Los datos ya están actualizados, se omite carga.');
+          const count = await new Promise((resolve) => {
+            const tx = db.transaction('centrosMedicos', 'readonly');
+            const store = tx.objectStore('centrosMedicos');
+            const req = store.count();
+            req.onsuccess = () => resolve(req.result);
+          });
+          document.getElementById('db-estado').textContent = 'Activa ✓';
+          document.getElementById('centros-cantidad').textContent = count;
+          return;
+        }
+
+        console.log('[DB] ⚠️ Versión distinta, recargando todos los datos...');
+
+        // Borrar todo antes de cargar lo nuevo
+        const txBorrarCentros = db.transaction('centrosMedicos', 'readwrite');
+        txBorrarCentros.objectStore('centrosMedicos').clear();
+        await txComplete(txBorrarCentros);
+
+        // 1. Cargar centros medicos
+        const respCentros = await fetch('data/centros_medicos.json');
+        const centros = await respCentros.json();
+
+        const txCentros = db.transaction('centrosMedicos', 'readwrite');
+        const storeCentros = txCentros.objectStore('centrosMedicos');
+        centros.forEach(centro => storeCentros.put(centro));
+        await txComplete(txCentros);
+        console.log('[DB] ' + centros.length + ' centros medicos cargados');
+
+        // 2. Cargar arbol de sintomas
+        const respSintomas = await fetch('data/sintomas.json');
+        const sintomasData = await respSintomas.json();
+
+        const txSint = db.transaction('nodosSintomas', 'readwrite');
+        const storeSint = txSint.objectStore('nodosSintomas');
+        Object.entries(sintomasData.nodos).forEach(([id, nodo]) => {
+          storeSint.put(Object.assign({ id: id }, nodo));
+        });
+        await txComplete(txSint);
+        console.log('[DB] Arbol de sintomas cargado');
+
+        // Guardar pregunta inicial Y LA NUEVA VERSIÓN
+        const txConfig = db.transaction('configuracion', 'readwrite');
+        txConfig.objectStore('configuracion').put({
+          clave: 'preguntaInicial',
+          valor: sintomasData.preguntaInicial
+        });
+        txConfig.objectStore('configuracion').put({
+          clave: 'versionDatos',
+          valor: VERSION_ACTUAL,
+          fechaActualizacion: new Date().toISOString().split('T')[0]
+        });
+        await txComplete(txConfig);
+
+        // 3. Cargar consejos naturales
+        const respConsejos = await fetch('data/consejos.json');
+        const consejos = await respConsejos.json();
+
+        const txCons = db.transaction('consejosNaturales', 'readwrite');
+        const storeCons = txCons.objectStore('consejosNaturales');
+        consejos.forEach(consejo => storeCons.put(consejo));
+        await txComplete(txCons);
+        console.log('[DB] ' + consejos.length + ' consejos naturales cargados');
+
         document.getElementById('db-estado').textContent = 'Activa ✓';
-        document.getElementById('centros-cantidad').textContent = count;
-        return;
-      }
-
-      console.log('[DB] Cargando datos iniciales...');
-
-      // 1. Cargar centros medicos
-      const respCentros = await fetch('data/centros_medicos.json');
-      const centros = await respCentros.json();
-
-      const txCentros = db.transaction('centrosMedicos', 'readwrite');
-      const storeCentros = txCentros.objectStore('centrosMedicos');
-      centros.forEach(centro => storeCentros.put(centro));
-      await txComplete(txCentros);
-      console.log('[DB] ' + centros.length + ' centros medicos cargados');
-
-      // 2. Cargar arbol de sintomas
-      const respSintomas = await fetch('data/sintomas.json');
-      const sintomasData = await respSintomas.json();
-
-      const txSint = db.transaction('nodosSintomas', 'readwrite');
-      const storeSint = txSint.objectStore('nodosSintomas');
-      Object.entries(sintomasData.nodos).forEach(([id, nodo]) => {
-        storeSint.put(Object.assign({ id: id }, nodo));
-      });
-      await txComplete(txSint);
-      console.log('[DB] Arbol de sintomas cargado');
-
-      // Guardar pregunta inicial en configuracion
-      const txConfig = db.transaction('configuracion', 'readwrite');
-      txConfig.objectStore('configuracion').put({
-        clave: 'preguntaInicial',
-        valor: sintomasData.preguntaInicial
-      });
-      txConfig.objectStore('configuracion').put({
-        clave: 'versionDatos',
-        valor: '1.0.0',
-        fechaActualizacion: '2026-10-01'
-      });
-      await txComplete(txConfig);
-
-      // 3. Cargar consejos naturales
-      const respConsejos = await fetch('data/consejos.json');
-      const consejos = await respConsejos.json();
-
-      const txCons = db.transaction('consejosNaturales', 'readwrite');
-      const storeCons = txCons.objectStore('consejosNaturales');
-      consejos.forEach(consejo => storeCons.put(consejo));
-      await txComplete(txCons);
-      console.log('[DB] ' + consejos.length + ' consejos naturales cargados');
-
-      document.getElementById('db-estado').textContent = 'Activa ✓';
-      document.getElementById('centros-cantidad').textContent = centros.length;
-      console.log('[DB] Datos iniciales cargados exitosamente');
+        document.getElementById('centros-cantidad').textContent = centros.length;
+        console.log('[DB] Datos iniciales cargados exitosamente');
+      };
 
     } catch (error) {
       console.error('[DB] Error al cargar datos iniciales:', error);
       document.getElementById('db-estado').textContent = 'Error: ' + error.message;
     }
   }
+
 
   // Helper: esperar a que una transaccion se complete
   function txComplete(tx) {
@@ -222,9 +236,9 @@ const DB = (function() {
         const nodosStore = txNodos.objectStore('nodosSintomas');
         const reqNodos = nodosStore.getAll();
 
-        reqConfig.onsuccess = function() {
+        reqConfig.onsuccess = function () {
           const preguntaInicial = reqConfig.result ? reqConfig.result.valor : 'INICIO';
-          reqNodos.onsuccess = function() {
+          reqNodos.onsuccess = function () {
             const nodosArray = reqNodos.result;
             const nodosObjeto = {};
             nodosArray.forEach(n => {
@@ -248,7 +262,7 @@ const DB = (function() {
         const tx = db.transaction('consejosNaturales', 'readonly');
         const store = tx.objectStore('consejosNaturales');
         const solicitud = store.getAll();
-        solicitud.onsuccess = function() {
+        solicitud.onsuccess = function () {
           let consejos = solicitud.result;
           if (categoria) {
             consejos = consejos.filter(c => c.categoria === categoria);
