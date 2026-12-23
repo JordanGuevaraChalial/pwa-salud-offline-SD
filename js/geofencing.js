@@ -18,31 +18,39 @@ const Geofencing = (function() {
 
   // Iniciar monitoreo de proximidad
   function iniciarMonitoreo() {
-    if (!navigator.geolocation) {
-      alert('Tu dispositivo no soporta geolocalizacion');
-      return;
-    }
-    if (!('Notification' in window)) {
-      alert('Tu navegador no soporta notificaciones');
-      return;
-    }
-
-    // Pedir permiso de notificaciones
-    if (Notification.permission === 'default') {
-      Notification.requestPermission().then(permiso => {
-        if (permiso === 'granted') comenzarMonitoreo();
-        else alert('Necesitas permitir notificaciones para esta funcion');
-      });
-    } else if (Notification.permission === 'granted') {
-      comenzarMonitoreo();
-    } else {
-      alert('Permiso de notificaciones denegado. Activalo en ajustes del navegador.');
-    }
+  if (!navigator.geolocation) {
+    UI.mostrarToast('⚠️ Tu dispositivo no soporta geolocalización');
+    return;
   }
+  if (!('Notification' in window)) {
+    UI.mostrarToast('⚠️ Tu navegador no soporta notificaciones');
+    return;
+  }
+
+  // ✅ Mejor manejo de los 3 estados del permiso
+  if (Notification.permission === 'granted') {
+    comenzarMonitoreo();
+  } 
+  else if (Notification.permission === 'default') {
+    UI.mostrarToast('🔔 Toca aquí para permitir notificaciones...');
+    Notification.requestPermission().then(permiso => {
+      if (permiso === 'granted') {
+        comenzarMonitoreo();
+      } else if (permiso === 'denied') {
+        UI.mostrarToast('❌ Notificaciones denegadas. Actívalas en ajustes del navegador.');
+      } else {
+        UI.mostrarToast('⚠️ Sin permiso de notificaciones');
+      }
+    });
+  } 
+  else { // 'denied'
+    UI.mostrarToast('❌ Notificaciones bloqueadas. Actívalas en ajustes del navegador.');
+  }
+}
 
   function comenzarMonitoreo() {
     if (watchId !== null) {
-      alert('El monitoreo ya esta activo');
+      UI.mostrarToast('El monitoreo ya esta activo');
       return;
     }
 
