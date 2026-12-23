@@ -206,11 +206,12 @@ const Mapa = (function() {
             break;
         }
         UI.mostrarToast('⚠️ ' + mensaje);
+        mapa.setView([-0.2717, -79.1828], 13);
       },
       {
         enableHighAccuracy: true,
-        timeout: 10000,
-        maximumAge: 0
+        timeout: 30000,
+        maximumAge: 60000
       }
     );
   }
