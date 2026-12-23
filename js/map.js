@@ -9,6 +9,7 @@ const Mapa = (function() {
   let capaMarcadores = null;
   let marcadorUbicacion = null;
   let lineaRuta = null;
+  let circuloPrecision = null;
   const CENTRO_SANTO_DOMINGO = [-0.25, -79.17]; // Aproximado
 
   // Inicializar mapa solo una vez
@@ -160,6 +161,10 @@ const Mapa = (function() {
         if (marcadorUbicacion) {
           mapa.removeLayer(marcadorUbicacion);
         }
+        // Eliminar circulo de precision anterior
+        if (circuloPrecision) {
+          mapa.removeLayer(circuloPrecision);
+        }
 
         // Crear marcador de ubicacion del usuario
         marcadorUbicacion = L.marker([lat, lon], {
@@ -172,7 +177,7 @@ const Mapa = (function() {
         }).addTo(mapa);
 
         // Agregar circulo de precision
-        L.circle([lat, lon], {
+        circuloPrecision = L.circle([lat, lon], {
           radius: precision,
           color: '#43A047',
           fillColor: '#43A047',
