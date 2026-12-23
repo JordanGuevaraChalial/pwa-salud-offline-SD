@@ -770,5 +770,32 @@
     "fuenteDato": "MSP 2025 - Listado oficial de establecimientos del distrito 23D01",
     "fechaActualizacion": "2026-12-11",
     "observaciones": "Establecimiento del listado oficial MSP distrito 23D01 (feb-2025); coordenada aproximada del sector, verificar con OpenStreetMap."
-  }
+  },
+  {
+  "id": "025",
+  "nombreOficial": "Consultorio Médico Comunitario - Sector Alessandro Volta",
+  "nombreCorto": "Consultorio Alessandro Volta",
+  "tipoCentro": "Consultorio",
+  "nivelAtencion": "Primer nivel",
+  "institucion": "Privado / Independiente",
+  "distritoSalud": "23D01",
+  "parroquia": "Santo Domingo de los Colorados",
+  "direccion": "Av. Jacinto y Benjamín Carrión, frente a Unidad Educativa Alessandro Volta",
+  "ubicacion": {
+    "latitud": -0.271661,
+    "longitud": -79.182804
+  },
+  "telefono": "Por verificar",
+  "horarioAtencion": "Lunes a Viernes: 08:00-17:00",
+  "especialidades": [
+    "Medicina General"
+  ],
+  "servicios": [
+    "Consulta externa"
+  ],
+  "fuenteDato": "Verificación en campo",
+  "fechaActualizacion": "2026-12-23",
+  "observaciones": "Identificado durante el trabajo de campo; no figuraba en el listado oficial inicial del MSP."
+}
+
 ]
