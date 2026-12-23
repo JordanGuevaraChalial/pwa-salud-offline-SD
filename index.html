@@ -302,9 +302,10 @@
         <div class="config-item">
           <h5>🔔 Alertas de proximidad</h5>
           <p>Recibe una notificacion cuando estes cerca de un centro medico (menos de 500m). Funciona sin internet.</p>
-          <button class="btn-principal" onclick="Geofencing.iniciarMonitoreo()">🔔 Activar alertas</button>
-          <button class="btn-secundario mt-1" onclick="Geofencing.detenerMonitoreo()">🔕 Desactivar</button>
+          <p id="estado-alertas" class="estado-apagado">Estado: <strong>Desactivadas</strong></p>
+          <button id="btn-alertas-proximidad" class="btn-principal">🔔 Activar alertas</button>
         </div>
+
         <div class="config-item">
           <h5>📱 Estado de la aplicacion</h5>
           <p>Service Worker: <strong id="sw-estado">Verificando...</strong></p>
