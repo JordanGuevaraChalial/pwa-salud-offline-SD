@@ -947,6 +947,13 @@ input:focus, select:focus {
 .nav-item:active {
   transform: scale(0.97);
 }
+.estado-apagado {
+  color: #616161;
+}
+.estado-activado {
+  color: #2e7d32;
+}
+
 
 /* Aparicion del toast de notificaciones (mantiene su centrado) */
 @keyframes toast-entrada {

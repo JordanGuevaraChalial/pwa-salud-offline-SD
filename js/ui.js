@@ -6,6 +6,7 @@
 
 const UI = (function() {
   let pantallaActual = 'inicio';
+  let alertasProximidadActivadas = false;
 
   // Inicializar modulo UI
   function init() {
@@ -216,6 +217,44 @@ const UI = (function() {
       console.error('[UI] Error al actualizar configuracion:', e);
     }
   }
+
+document.addEventListener('DOMContentLoaded', function() {
+  const btnAlertas = document.getElementById('btn-alertas-proximidad');
+  const textoEstado = document.getElementById('estado-alertas');
+
+  if (btnAlertas) {
+    btnAlertas.addEventListener('click', async function() {
+      if (!alertasProximidadActivas) {
+        // Intentar activar
+        if (!('Notification' in window)) {
+          UI.mostrarToast('⚠️ Tu navegador no soporta notificaciones');
+          return;
+        }
+
+        const permiso = await Notification.requestPermission();
+        if (permiso === 'granted') {
+          Geofencing.iniciarMonitoreo();
+          alertasProximidadActivas = true;
+          this.textContent = '🔕 Desactivar alertas';
+          textoEstado.innerHTML = 'Estado: <strong class="estado-activado">Activadas ✓</strong>';
+          UI.mostrarToast('Alertas de proximidad activadas');
+        } else if (permiso === 'denied') {
+          UI.mostrarToast('Notificaciones bloqueadas. Actívalas en ajustes del navegador.');
+        } else {
+          UI.mostrarToast('⚠️ Debes permitir las notificaciones');
+        }
+      } else {
+        // Desactivar
+        Geofencing.detenerMonitoreo();
+        alertasProximidadActivas = false;
+        this.textContent = 'Activar alertas';
+        textoEstado.innerHTML = 'Estado: <strong>Desactivadas</strong>';
+        UI.mostrarToast('Alertas de proximidad desactivadas');
+      }
+    });
+  }
+});
+
 
   // API publica
   return {
